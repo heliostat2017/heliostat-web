@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>N.I.K. HELIOSTAT — Energy Service Company</title>
+<meta name="description" content="N.I.K. HELIOSTAT ΙΚΕ: συμπαραγωγή, παραγωγή ηλεκτρισμού, ψύξη και θέρμανση. Στοιχεία εταιρείας και επικοινωνία.">
+<link rel="stylesheet" href="assets/fonts/manrope.css">
+<style>
+  :root {
+    --ink: #10282f;
+    --muted: #4f656b;
+    --sea: #0e5a6b;
+    --sea-dark: #0a3f4c;
+    --sun: #f2a516;
+    --paper: #ffffff;
+    --mist: #eef4f5;
+    --line: #d3e0e3;
+    box-sizing: border-box;
+  }
+  *, *::before, *::after { box-sizing: inherit; }
+  html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+  body {
+    margin: 0;
+    font-family: "Manrope", "Segoe UI", Arial, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.65;
+  }
+  img { max-width: 100%; display: block; }
+  a { color: var(--sea); }
+  :focus-visible { outline: 3px solid var(--sun); outline-offset: 2px; }
+  .wrap { width: min(1080px, 100% - 40px); margin-inline: auto; }
+
+  header {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(255,255,255,.96);
+    border-bottom: 1px solid var(--line);
+    backdrop-filter: blur(6px);
+  }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 64px; flex-wrap: wrap; }
+  header img { height: 40px; width: auto; }
+  nav { display: flex; gap: 20px; flex-wrap: wrap; }
+  nav a { text-decoration: none; color: var(--ink); font-weight: 500; font-size: .95rem; padding: 4px 0; border-bottom: 2px solid transparent; }
+  nav a:hover { border-bottom-color: var(--sun); }
+
+  .hero { position: relative; color: #fff; background: var(--sea-dark); }
+  .hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .38; }
+  .hero .wrap { position: relative; padding: 110px 0 120px; }
+  .hero p.tag { margin: 0 0 12px; font-weight: 500; color: var(--sun); }
+  .hero h1 { margin: 0 0 16px; font-size: clamp(2.2rem, 6vw, 4rem); line-height: 1.1; font-weight: 800; max-width: 14ch; }
+  .hero p.lead { margin: 0 0 30px; font-size: 1.2rem; max-width: 46ch; }
+  .btn { display: inline-block; background: var(--sun); color: var(--ink); font-weight: 700; text-decoration: none; padding: 14px 26px; border-radius: 4px; }
+  .btn:hover { background: #ffb937; }
+
+  section { padding: 76px 0; }
+  section.alt { background: var(--mist); }
+  h2 { margin: 0 0 28px; font-size: clamp(1.6rem, 3.5vw, 2.2rem); line-height: 1.2; font-weight: 800; color: var(--sea-dark); }
+  h3 { margin: 0 0 8px; font-size: 1.15rem; line-height: 1.3; }
+  .mission { font-size: 1.3rem; max-width: 52ch; margin: 0; }
+
+  .services { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 0 40px; }
+  .services li { padding: 22px 0; border-top: 3px solid var(--sea); }
+  .services p { margin: 0; color: var(--muted); }
+
+  .projects { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 32px; }
+  .projects img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; margin-bottom: 16px; background: var(--line); }
+  .projects p { margin: 0; color: var(--muted); }
+
+  dl { margin: 0; display: grid; grid-template-columns: minmax(150px, 220px) 1fr; border-top: 1px solid var(--line); }
+  dt, dd { margin: 0; padding: 14px 0; border-bottom: 1px solid var(--line); }
+  dt { color: var(--muted); font-weight: 500; }
+  dd { font-weight: 700; }
+
+  .contact { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 32px; }
+  .contact h3 { color: var(--muted); font-weight: 500; font-size: 1rem; }
+  .contact p { margin: 0; font-size: 1.1rem; font-weight: 700; }
+  .contact a { display: block; text-decoration: none; }
+  .contact a:hover { text-decoration: underline; }
+
+  footer { background: var(--sea-dark); color: #cfe0e4; padding: 26px 0; font-size: .92rem; }
+
+  @media (max-width: 560px) {
+    dl { grid-template-columns: 1fr; }
+    dt { padding-bottom: 0; border-bottom: 0; }
+    dd { padding-top: 2px; }
+    .hero .wrap { padding: 80px 0 90px; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a href="#top" aria-label="N.I.K. HELIOSTAT — αρχική"><img src="assets/heliostat-logo.svg" alt="N.I.K. HELIOSTAT ΙΚΕ — Energy Service Company"></a>
+    <nav aria-label="Κύριο μενού">
+      <a href="#about">Η εταιρεία</a>
+      <a href="#services">Υπηρεσίες</a>
+      <a href="#projects">Έργα</a>
+      <a href="#details">Στοιχεία</a>
+      <a href="#contact">Επικοινωνία</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <img src="assets/cogeneration-engines.jpg" alt="">
+    <div class="wrap">
+      <p class="tag">Energy Service Company</p>
+      <h1>Φθηνή και αξιόπιστη ενέργεια</h1>
+      <p class="lead">Συμπαραγωγή, παραγωγή ηλεκτρισμού, ψύξη και θέρμανση για κτίρια και βιομηχανία.</p>
+      <a class="btn" href="#contact">Επικοινωνήστε μαζί μας</a>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap">
+      <h2>Η εταιρεία</h2>
+      <p class="mission">Αποστολή της εταιρείας είναι να παρέχει φθηνή και αξιόπιστη ενέργεια με σεβασμό στον άνθρωπο και το περιβάλλον.</p>
+    </div>
+  </section>
+
+  <section id="services" class="alt">
+    <div class="wrap">
+      <h2>Υπηρεσίες</h2>
+      <ul class="services">
+        <li>
+          <h3>Συμπαραγωγή</h3>
+          <p>Παραγωγή ηλεκτρισμού με ταυτόχρονη ανάκτηση της θερμότητας για ατμό, ζεστό νερό, ψύξη ή ξήρανση, με φυσικό αέριο, υγραέριο ή βιοαέριο.</p>
+        </li>
+        <li>
+          <h3>Παραγωγή ηλεκτρισμού</h3>
+          <p>Μονάδες παραγωγής ηλεκτρισμού με μηχανές εσωτερικής καύσεως, για ιδιοκατανάλωση ή για κάλυψη αιχμών.</p>
+        </li>
+        <li>
+          <h3>Ψύξη και θέρμανση με αέρια καύσιμα</h3>
+          <p>Ψύκτες απορρόφησης που λειτουργούν με φυσικό αέριο, υγραέριο, ατμό ή ζεστό νερό και χρησιμοποιούν ελάχιστο ηλεκτρισμό.</p>
+        </li>
+        <li>
+          <h3>Ψύξη και θέρμανση με θαλασσινό νερό</h3>
+          <p>Δίκτυα κλιματισμού που αξιοποιούν τη σταθερή θερμοκρασία της θάλασσας, με πολύ μικρότερη κατανάλωση ηλεκτρισμού.</p>
+        </li>
+        <li>
+          <h3>Ηλιακή θέρμανση και ψύξη</h3>
+          <p>Εγκαταστάσεις που καλύπτουν θέρμανση και κλιματισμό με ηλιακή ενέργεια.</p>
+        </li>
+        <li>
+          <h3>Χρηματοδότηση και διεύθυνση έργων</h3>
+          <p>Υποστήριξη στην εξασφάλιση χρηματοδότησης και διεύθυνση κατασκευής, για μικρότερο κόστος και κίνδυνο.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>Έργα</h2>
+      <ul class="projects">
+        <li>
+          <img src="assets/golden-hall.jpg" alt="Εμπορικό κέντρο Golden Hall" loading="lazy">
+          <h3>Εμπορικό κέντρο Golden Hall</h3>
+          <p>Συμπαραγωγή με δύο μηχανές φυσικού αερίου 1 MW η καθεμία, για ηλεκτρισμό, θέρμανση και ψύξη του κέντρου.</p>
+        </li>
+        <li>
+          <img src="assets/hilton-athens.jpg" alt="Ξενοδοχείο Hilton Αθηνών" loading="lazy">
+          <h3>Ξενοδοχείο Hilton Αθηνών</h3>
+          <p>Παραγωγή ηλεκτρισμού με φυσικό αέριο και χρήση της θερμότητας του κινητήρα για τη θέρμανση του ξενοδοχείου.</p>
+        </li>
+        <li>
+          <img src="assets/peristeri-town-hall.jpg" alt="Δημαρχείο Περιστερίου" loading="lazy">
+          <h3>Δημαρχείο Περιστερίου</h3>
+          <p>Θέρμανση και ψύξη του κτιρίου με καύση φυσικού αερίου σε διβάθμιο ψύκτη-λέβητα.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="details" class="alt">
+    <div class="wrap">
+      <h2>Στοιχεία εταιρείας</h2>
+      <dl>
+        <dt>Επωνυμία</dt><dd>N.I.K. HELIOSTAT ΙΚΕ</dd>
+        <dt>Νομική μορφή</dt><dd>Ιδιωτική Κεφαλαιουχική Εταιρεία (ΙΚΕ)</dd>
+        <dt>Αριθμός ΓΕΜΗ</dt><dd>143051501000</dd>
+        <dt>ΑΦΜ</dt><dd>800853778</dd>
+        <dt>ΔΟΥ</dt><dd>Νέας Ιωνίας</dd>
+        <dt>Έδρα</dt><dd>Νικομηδείας 1, 14232 Νέα Ιωνία, Αττική</dd>
+        <dt>Εταιρικό κεφάλαιο</dt><dd>10.000 €</dd>
+        <dt>Διαχειριστής</dt><dd>Κορρές Νικόλας</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>Επικοινωνία</h2>
+      <div class="contact">
+        <div>
+          <h3>Διεύθυνση</h3>
+          <p>Νικομηδείας 1<br>14232 Νέα Ιωνία, Αττική</p>
+        </div>
+        <div>
+          <h3>Τηλέφωνο</h3>
+          <p>
+            <a href="tel:+302106851159">210 6851159</a>
+            <a href="tel:+302106844194">210 6844194</a>
+          </p>
+        </div>
+        <div>
+          <h3>Email</h3>
+          <p><a href="mailto:mail@heliostat.gr">mail@heliostat.gr</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© N.I.K. HELIOSTAT ΙΚΕ</div>
+</footer>
+
+</body>
+</html>
